@@ -1,0 +1,10 @@
+# 本地登录凭证和浏览器资料（含 Cookie、历史记录，不能上传）
+task2/f2.1/cookies.json
+task2/f2.1/browser_data/
+
+# 本地环境、依赖和缓存（可由依赖文件重新安装/生成）
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
